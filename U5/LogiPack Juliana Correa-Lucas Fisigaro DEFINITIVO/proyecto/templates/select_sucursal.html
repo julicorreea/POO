@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block title %}Selecccionar Sucursal{% endblock %}
+
+{% block content %}
+<h1>Selecccionar Sucursal</h1>
+<form method="post" action="{{ url_for('despachante') }}">
+    <div>
+        <label for="idsucursal">Sucursal:</label>
+        <select id="idsucursal" name="idsucursal" required>
+            {% for sucursal in sucursales %}
+                <option value="{{ sucursal.id }}"> N° {{ sucursal.numero }} {{sucursal.provincia}}, {{sucursal.localidad}}</option>
+            {% endfor %}
+        </select>
+    </div>
+    <button type="submit">Siguiente</button>
+</form>
+{% endblock %}

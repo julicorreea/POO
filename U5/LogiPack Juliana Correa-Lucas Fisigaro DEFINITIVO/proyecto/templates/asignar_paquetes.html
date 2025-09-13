@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+
+{% block title %}Asignar Paquetes a Repartidor{% endblock %}
+
+{% block content %}
+<h1>Asignar Paquetes a Repartidor</h1>
+<form method="POST" action="{{ url_for('asignar_paquetes') }}">
+    <h2>Repartidores</h2>
+    <ul>
+        {% for repartidor in repartidores %}
+            <li>
+                <input type="radio" name="idrepartidor" value="{{ repartidor.id }}" required>
+                {{ repartidor.nombre }} (DNI: {{ repartidor.dni }})
+            </li>
+        {% endfor %}
+    </ul>
+
+    <h2>Paquetes no asignados</h2>
+    <ul>
+        {% for paquete in paquetes %}
+            <li>
+                <input type="checkbox" name="paquete_ids" value="{{ paquete.id }}">
+                Número de Envío: {{ paquete.numeroenvio }},
+                Dirección del Destinatario: {{ paquete.dirdestinatario }}
+            </li>
+        {% endfor %}
+    </ul>
+
+    <div style="text-align: center;">
+        <button type="submit" class="center-button">Asignar Paquetes</button>
+    </div>
+</form>
+{% endblock %}

@@ -1,0 +1,222 @@
+[
+    {
+        "label": "tkinter",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "ttk",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "font",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "ttk",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "messagebox",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "ttk",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "font",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "ttk",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "font",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "ttk",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "Ventana",
+        "kind": 6,
+        "importPath": "Celdas (En Place)",
+        "description": "Celdas (En Place)",
+        "peekOfCode": "class Ventana(object):\n    __ventana: object\n    def __init__(self):\n        self.__ventana = Tk()\n        self.__ventana.title('Geometría de Celdas en Ventana')\n        for r in range (0, 5):\n            for c in range (0, 5):\n                cell = Entry(self.__ventana, width=10)\n                cell.grid(padx = 5, pady = 5, row = r, column = c)\n                cell.insert(0, '({},{})'.format(r,c))",
+        "detail": "Celdas (En Place)",
+        "documentation": {}
+    },
+    {
+        "label": "Aplicacion",
+        "kind": 6,
+        "importPath": "Distribución (En Pack)",
+        "description": "Distribución (En Pack)",
+        "peekOfCode": "class Aplicacion(tk.Tk):\n    def __init__(self):\n        super().__init__()\n        self.title('Pack Geometry')\n        label_a = tk.Label(self, text='Label A', bg='yellow')\n        label_b = tk.Label(self, text='Label B', bg='orange')\n        label_c = tk.Label(self, text='Label C', bg='red')\n        label_d = tk.Label(self, text='Label D', bg='green')\n        label_e = tk.Label(self, text='Label E', bg='blue')\n        opts = {'ipadx':10, 'ipady':10, 'fill':tk.BOTH}",
+        "detail": "Distribución (En Pack)",
+        "documentation": {}
+    },
+    {
+        "label": "LabelConEstilo",
+        "kind": 6,
+        "importPath": "Font (En grid)",
+        "description": "Font (En grid)",
+        "peekOfCode": "class LabelConEstilo(tk.Tk):\n    def __init__(self):\n        super().__init__()\n        self.title('Font')\n        self.resizable(0,0)\n        self.geometry('255x195')\n        self.config(padx=5, pady=5)\n        fuente=font.Font(font='Verdana 10',weight='normal')\n        self.valorMM=tk.IntVar()\n        self.__texto=tk.StringVar()",
+        "detail": "Font (En grid)",
+        "documentation": {}
+    },
+    {
+        "label": "testAPP",
+        "kind": 2,
+        "importPath": "Font (En grid)",
+        "description": "Font (En grid)",
+        "peekOfCode": "def testAPP():\n    app=LabelConEstilo()\n    app.mainloop()\nif __name__=='__main__':\n    testAPP()",
+        "detail": "Font (En grid)",
+        "documentation": {}
+    },
+    {
+        "label": "Aplicacion",
+        "kind": 6,
+        "importPath": "InToCm (En Grid)",
+        "description": "InToCm (En Grid)",
+        "peekOfCode": "class Aplicacion():\n    __ventana:object\n    __pulgadas:object\n    __centimetros:object\n    def __init__(self):\n        self.__ventana = Tk()\n        self.__ventana.geometry('290x115')\n        self.__ventana.title('Conversor de Pulgadas a Centímetros')\n        mainframe = ttk.Frame(self.__ventana, padding='3 3 12 12')\n        mainframe.grid(column=0, row=0, sticky=(N, W, E, S))",
+        "detail": "InToCm (En Grid)",
+        "documentation": {}
+    },
+    {
+        "label": "testAPP",
+        "kind": 2,
+        "importPath": "InToCm (En Grid)",
+        "description": "InToCm (En Grid)",
+        "peekOfCode": "def testAPP():\n    mi_app = Aplicacion()\nif __name__ == '__main__':\n    testAPP()",
+        "detail": "InToCm (En Grid)",
+        "documentation": {}
+    },
+    {
+        "label": "Aplicacion",
+        "kind": 6,
+        "importPath": "Login (En Pack)",
+        "description": "Login (En Pack)",
+        "peekOfCode": "class Aplicacion():\n    __ventana:object\n    __clave:object\n    __usuario:object\n    def __init__(self):\n        self.__ventana = Tk()\n        self.__ventana.title(\"Login\")\n        self.__ventana.resizable(0, 0)\n        fuente = font.Font(weight='bold')\n        self.usuarioLbl = ttk.Label(self.__ventana, text='Usuario: ', font=fuente)",
+        "detail": "Login (En Pack)",
+        "documentation": {}
+    },
+    {
+        "label": "testAPP",
+        "kind": 2,
+        "importPath": "Login (En Pack)",
+        "description": "Login (En Pack)",
+        "peekOfCode": "def testAPP():\n    mi_app = Aplicacion()\nif __name__ == '__main__':\n    testAPP()",
+        "detail": "Login (En Pack)",
+        "documentation": {}
+    },
+    {
+        "label": "App",
+        "kind": 6,
+        "importPath": "Options (En pack)",
+        "description": "Options (En pack)",
+        "peekOfCode": "class App(tk.Tk):\n    __version='Version 1.0'\n    def __init__(self):\n        super().__init__()\n        self.fuente = font.Font(weight='normal')\n        barraMenu=Menu(self)\n        menuArchivo=Menu(barraMenu, tearoff=0)\n        menuAyuda=Menu(barraMenu, tearoff=0)\n        menuSalir=Menu(barraMenu, tearoff=0)\n        menuArchivo.add_command(label=\"Nuevo\",",
+        "detail": "Options (En pack)",
+        "documentation": {}
+    },
+    {
+        "label": "Aplicacion",
+        "kind": 6,
+        "importPath": "Ventanas (En pack creo)",
+        "description": "Ventanas (En pack creo)",
+        "peekOfCode": "class Aplicacion():\n    ## variables de clase\n    ventana = 0\n    posx_y = 0\n    __ventanaPrincipal: object\n    __dialogo: object\n    def __init__(self):\n        self.__ventanaPrincipal = Tk()\n        self.__ventanaPrincipal.geometry('300x200+500+50')\n        self.__ventanaPrincipal.resizable(0,0)",
+        "detail": "Ventanas (En pack creo)",
+        "documentation": {}
+    },
+    {
+        "label": "testAPP",
+        "kind": 2,
+        "importPath": "Ventanas (En pack creo)",
+        "description": "Ventanas (En pack creo)",
+        "peekOfCode": "def testAPP():\n    mi_app = Aplicacion()\n    return(0)\nif __name__ == '__main__':\n    testAPP()",
+        "detail": "Ventanas (En pack creo)",
+        "documentation": {}
+    }
+]

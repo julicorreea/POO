@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block title %}Register Package{% endblock %}
+
+{% block content %}
+<h1>Registrar Paquete</h1>
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                <div class="alert alert-success" role="alert">
+                    {{ messages[0][1] }}
+                </div>
+            {% endif %}
+        {% endwith %}
+
+<form method="post" action="{{ url_for('register_package') }}">
+    <div>
+        <label for="peso">Peso en kg:</label>
+        <input type="text" id="peso" name="peso" required>
+    </div>
+    <div>
+        <label for="nomdestinatario">Nombre del Destinatario:</label>
+        <input type="text" id="nomdestinatario" name="nomdestinatario" required>
+    </div>
+    <div>
+        <label for="dirdestinatario">Dirección del Destinatario:</label>
+        <input type="text" id="dirdestinatario" name="dirdestinatario" required>
+    </div>
+    <div>
+        <label for="Sucursal">Sucursal Elegida: </label>
+        <label for="Sucursal" > {{sucursal_numero}}</label>
+    </div>
+
+    <button type="submit">Registrar Paquete</button>
+</form>
+{% endblock %}

@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+
+{% block title %}Salida de Transporte{% endblock %}
+
+{% block content %}
+<h1>Salida de Transporte</h1>
+<form method="POST" action="{{ url_for('salidatransporte') }}">
+    <label for="idsucursal_destino">Seleccionar Sucursal Destino:</label>
+    <select name="idsucursal_destino" required>
+        {% for sucursal in sucursales %}
+            <option value="{{ sucursal.id }}">{{ sucursal.numero }} - {{ sucursal.provincia }} - {{ sucursal.localidad }}</option>
+        {% endfor %}
+    </select>
+
+    <h2>Paquetes sin repartir</h2>
+    <ul>
+        {% if paquetes %}
+            {% for paquete in paquetes %}
+                <li>
+                    <input type="checkbox" name="paquetes_ids" value="{{ paquete.id }}">
+                    Número de Envío: {{ paquete.numeroenvio }}, Dirección: {{ paquete.dirdestinatario }}
+                </li>
+            {% endfor %}
+        {% else %}
+            <li>No hay paquetes disponibles.</li>
+        {% endif %}
+    </ul>
+
+    <button type="submit">Registrar Transporte</button>
+</form>
+{% endblock %}

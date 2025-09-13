@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+
+{% block title %}Gestionar Paquete{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+    <h1>Gestionar Paquete</h1>
+    {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+            <div class="alert alert-warning">
+                {% for category, message in messages %}
+                    <p>{{ message }}</p>
+                {% endfor %}
+            </div>
+        {% endif %}
+    {% endwith %}
+    <p>Número de Envío: {{ paquete.numeroenvio }}</p>
+    <p>Dirección del Destinatario: {{ paquete.dirdestinatario }}</p>
+
+    <form method="POST" action="{{ url_for('manipular_paquete', paquete_id=paquete.id) }}">
+        <div class="form-group">
+            <label for="entregado">Estado del Paquete</label>
+            <select class="form-control" id="entregado" name="entregado" required>
+                <option value="true">Entregado</option>
+                <option value="false">No Entregado</option>
+            </select>
+        </div>
+            <div class="form-group">
+                <label for="observaciones">Observaciones</label>
+                <textarea class="form-control" id="observaciones" name="observaciones"></textarea>
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Registrar</button>
+    </form>
+</div>
+{% endblock %}

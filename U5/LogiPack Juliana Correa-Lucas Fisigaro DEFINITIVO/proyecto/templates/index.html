@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block title %}Inicio{% endblock %}
+
+{% block content %}
+<div class="custom-container mt-5">
+    <h1>Bienvenido al Sistema de Gestión de Paquetes LogiPack</h1>
+    <div class="d-flex flex-column align-items-center mt-5">
+        <a href="{{ url_for('select_sucursal') }}" class="center-button">Despachante</a>
+        <a href="{{ url_for('repartidor_login') }}" class="center-button">Repartidor</a>
+    </div>
+</div>
+{% endblock %}

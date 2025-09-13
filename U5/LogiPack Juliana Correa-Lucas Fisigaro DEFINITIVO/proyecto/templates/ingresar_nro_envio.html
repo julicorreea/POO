@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block title %}Ingresar Número de Envío{% endblock %}
+
+{% block content %}
+<h1>Ingresar Número de Envío</h1>
+<form method="POST" action="{{ url_for('ingresar_nro_envio') }}">
+    <div class="form-group">
+        <label for="numeroenvio">Número de Envío del Paquete</label>
+        <input type="text" class="form-control" id="numeroenvio" name="numeroenvio" required>
+    </div>
+    <button type="submit" class="btn btn-primary">Buscar Paquete</button>
+</form>
+{% endblock %}

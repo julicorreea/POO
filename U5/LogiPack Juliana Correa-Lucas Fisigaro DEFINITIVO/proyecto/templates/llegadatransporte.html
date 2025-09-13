@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block title %}Llegada de Transporte{% endblock %}
+
+{% block content %}
+<h1>Registrar Llegada de Transporte</h1>
+<form method="POST" action="{{ url_for('llegadatransporte') }}">
+    <h2>Transportes en Ruta</h2>
+    <ul>
+        {% for transporte in transportes %}
+            <li>
+                <input type="radio" name="idtransporte" value="{{ transporte.id }}" required>
+                Número de Transporte: {{ transporte.numerotransporte }},
+                Fecha y Hora de Salida: {{ transporte.fechahorasalida }}
+            </li>
+        {% endfor %}
+    </ul>
+
+    <button type="submit">Registrar Llegada</button>
+</form>
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block title %}Dashboard Repartidor{% endblock %}
+
+{% block content %}
+<h1>Bienvenido, {{ repartidor.nombre }}</h1>
+<p>ID de Repartidor: {{ repartidor.id }}</p>
+<div class="menu">
+    <a href="{{ url_for('ingresar_nro_envio') }}" class="btn center-button">Ingresar Número de Envío</a>
+
+</div>
+{% endblock %}

@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %}Despachante{% endblock %}
+
+{% block content %}
+
+        <h1 class="mb-4">Despachante</h1>
+        <p class="subtitle">Sucursal seleccionada: N°: {{ sucursal.numero }} - {{sucursal.provincia}} - {{sucursal.localidad}}</p>
+        <div class="menu">  
+            <a href="{{ url_for('register_package') }}" class="center-button">Registrar Paquete</a>
+            <a href="{{ url_for('salidatransporte') }}" class="center-button">Registrar salida Transporte</a>
+            <a href="{{ url_for('llegadatransporte') }}" class="center-button"> Registrar Llegada Transporte</a>
+            <a href="{{ url_for('asignar_paquetes') }}" class="center-button">Asignar Paquetes a Repartidor</a>
+        </div>
+{% endblock %}
